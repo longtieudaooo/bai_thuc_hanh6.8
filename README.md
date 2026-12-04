@@ -3,24 +3,24 @@
 ![.NET Framework](https://img.shields.io/badge/.NET%20Framework-4.8-512BD4?logo=dotnet)
 ![C# WinForms](https://img.shields.io/badge/C%23-WinForms-239120?logo=csharp)
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-2019%2B-CC2927?logo=microsoftsqlserver)
-![Architecture](https://img.shields.io/badge/Architecture-3--Tier%20(DTO%20%7C%20DAL%20%7C%20BUS%20%7C%20GUI)-0D6EFD)
+![Architecture](<https://img.shields.io/badge/Architecture-3--Tier%20(DTO%20%7C%20DAL%20%7C%20BUS%20%7C%20GUI)-0D6EFD>)
 
 ## 1. Thông tin sinh viên & Đồ án
 
-| Thông tin | Chi tiết |
-| :--- | :--- |
-| **Tên đề tài** | Hệ thống Quản lý Bàn Bida & Dịch vụ Giải trí (Billiards Club Management System) |
-| **Sinh viên thực hiện** | **Lại Thanh Long** |
-| **Mã số sinh viên (MSSV)** | **24810310231** |
-| **Lớp** | **D19CNPM3** |
-| **Công nghệ sử dụng** | C# WinForms (.NET Framework 4.8), ADO.NET (`SqlConnection`, `SqlCommand`, `SqlDataAdapter`, `SqlTransaction`), MS Chart (`System.Windows.Forms.DataVisualization.Charting`), SQL Server |
-| **Kiến trúc phần mềm** | Mô hình 3 lớp chuẩn: **DTO → DAL → BUS → GUI** |
+| Thông tin                  | Chi tiết                                                                                                                                                                                |
+| :------------------------- | :-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Tên đề tài**             | Hệ thống Quản lý Bàn Bida & Dịch vụ Giải trí (Billiards Club Management System)                                                                                                         |
+| **Sinh viên thực hiện**    | **Lại Thanh Long**                                                                                                                                                                      |
+| **Mã số sinh viên (MSSV)** | **24810310231**                                                                                                                                                                         |
+| **Lớp**                    | **D19CNPM3**                                                                                                                                                                            |
+| **Công nghệ sử dụng**      | C# WinForms (.NET Framework 4.8), ADO.NET (`SqlConnection`, `SqlCommand`, `SqlDataAdapter`, `SqlTransaction`), MS Chart (`System.Windows.Forms.DataVisualization.Charting`), SQL Server |
+| **Kiến trúc phần mềm**     | Mô hình 3 lớp chuẩn: **DTO → DAL → BUS → GUI**                                                                                                                                          |
 
 ---
 
 ## 2. Video Demo Ứng Dụng
 
-> 🎬 **Link Video Demo (YouTube / Google Drive):** *[Chèn link video demo tại đây](https://drive.google.com/file/d/1ggIIPB3cu10aTk5jU8JxaKNlb7CL3YdL/view?usp=sharing)*
+> 🎬 **Link Video Demo (YouTube / Google Drive):** _[Chèn link video demo tại đây](https://drive.google.com/file/d/1ggIIPB3cu10aTk5jU8JxaKNlb7CL3YdL/view?usp=sharing)_ đã chèn link
 
 ---
 
@@ -98,18 +98,23 @@ D19CNPM3_24810310231_LaiThanhLong_BilliardsClub/
 ## 5. Hình ảnh minh họa giao diện ứng dụng
 
 ### 5.1. Sơ đồ bàn bida trực quan (Trống – Đang chơi – Bảo trì)
+
 ![Sơ đồ bàn bida trực quan](docs/01_so_do_ban.png)
 
 ### 5.2. Gọi đồ uống / đồ ăn / thuê phụ kiện
+
 ![Gọi dịch vụ và chi tiết hóa đơn](docs/02_goi_dich_vu.png)
 
 ### 5.3. Hộp thoại xác nhận thanh toán tự động (làm tròn block 15 phút)
+
 ![Xác nhận thanh toán hóa đơn](docs/03_thanh_toan.png)
 
 ### 5.4. Báo cáo doanh thu, KPI, cơ cấu loại bàn & hiệu suất khai thác bàn
+
 ![Báo cáo doanh thu và hiệu suất bàn](docs/04_bao_cao_doanh_thu.png)
 
 ### 5.5. Top 5 dịch vụ bán chạy, khung giờ cao điểm & cảnh báo tồn kho (CSV)
+
 ![Top dịch vụ, khung giờ và cảnh báo tồn kho](docs/05_canh_bao_ton_kho.png)
 
 ---
@@ -117,6 +122,7 @@ D19CNPM3_24810310231_LaiThanhLong_BilliardsClub/
 ## 6. Hướng dẫn cài đặt & chạy dự án
 
 ### Bước 1: Khởi tạo Cơ sở dữ liệu SQL Server
+
 Mở **PowerShell / Command Prompt** tại thư mục gốc của dự án và chạy lệnh sau (hoặc mở file `Database/ScriptDB.sql` trong SSMS và bấm **Execute**):
 
 ```powershell
@@ -128,6 +134,7 @@ sqlcmd -S "ADMIN-PC\KTEAM" -E -i "Database\ScriptDB.sql"
 > Nếu chạy trên máy có tên SQL Server Instance khác, vui lòng cập nhật `Data Source` tương ứng trong `src/GUI/App.config`.
 
 ### Bước 2: Build và Chạy ứng dụng
+
 - **Cách 1 – Bằng Visual Studio:**
   1. Mở file `src/BilliardsClub.sln` bằng Visual Studio 2019/2022+.
   2. Nhấn chuột phải vào project `GUI` → chọn **Set as Startup Project**.
