@@ -20,7 +20,7 @@
 
 ## 2. Video Demo Ứng Dụng
 
-> 🎬 **Link Video Demo (YouTube / Google Drive):** _[Chèn link video demo tại đây](https://drive.google.com/file/d/1ggIIPB3cu10aTk5jU8JxaKNlb7CL3YdL/view?usp=sharing)_ đã chèn link
+> 🎬 **Link Video Demo (YouTube / Google Drive):** _[Chèn link video demo tại đây](https://drive.google.com/file/d/1ggIIPB3cu10aTk5jU8JxaKNlb7CL3YdL/view?usp=sharing)_ đã chèn link rồi ạ
 
 ---
 
