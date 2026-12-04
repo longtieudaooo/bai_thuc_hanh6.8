@@ -1,0 +1,17 @@
+# Visual Studio / .NET build artifacts
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+*.pdb
+*.tmp
+packages/
+TestResults/
+.vscode/
+Thumbs.db
+Desktop.ini
